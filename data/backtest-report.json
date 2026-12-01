@@ -1,0 +1,109 @@
+{
+  "bars": 721,
+  "startTime": 1793541600000,
+  "endTime": 1796133990000,
+  "startPrice": 94.84974888405048,
+  "endPrice": 73.19170006670073,
+  "buyHoldReturnPct": -22.834060260745375,
+  "strategyReturnPct": -0.6120637712446659,
+  "trades": 12,
+  "roundTrips": 6,
+  "winRatePct": 33.33333333333333,
+  "maxDrawdownPct": 1.6692163041434105,
+  "profitFactor": 0.8298202340971234,
+  "feesPaidUsdc": 29.86166329172046,
+  "realizedPnlUsdc": -46.25987312168718,
+  "finalNavUsdc": 9938.793622875533,
+  "tradeLog": [
+    {
+      "time": 1793887200000,
+      "side": "BUY",
+      "price": 95.40345795326759,
+      "sizeSol": 26.23070540300357,
+      "reason": "uptrend pullback to EMA20 (RSI 49.4, ATR 0.33)"
+    },
+    {
+      "time": 1793894400000,
+      "side": "SELL",
+      "price": 89.94558781905016,
+      "sizeSol": 26.23070540300357,
+      "reason": "stop-loss hit at 90.04 (entry 95.40)",
+      "pnl": -145.52311983489062
+    },
+    {
+      "time": 1794931200000,
+      "side": "BUY",
+      "price": 72.4834803151042,
+      "sizeSol": 34.014048137842565,
+      "reason": "uptrend pullback to EMA20 (RSI 50.0, ATR 0.46)"
+    },
+    {
+      "time": 1795132800000,
+      "side": "SELL",
+      "price": 72.99532428592998,
+      "sizeSol": 34.014048137842565,
+      "reason": "trend flip (EMA20 < EMA50)",
+      "pnl": 14.927018988633336
+    },
+    {
+      "time": 1795402800000,
+      "side": "BUY",
+      "price": 70.24208467810269,
+      "sizeSol": 35.143818779576634,
+      "reason": "uptrend pullback to EMA20 (RSI 50.4, ATR 0.19)"
+    },
+    {
+      "time": 1795442400000,
+      "side": "SELL",
+      "price": 76.31212687807285,
+      "sizeSol": 35.143818779576634,
+      "reason": "take-profit hit at 76.39 (entry 70.24)",
+      "pnl": 210.64256350244705
+    },
+    {
+      "time": 1795460400000,
+      "side": "BUY",
+      "price": 73.22597877834627,
+      "sizeSol": 34.42317436078252,
+      "reason": "uptrend pullback to EMA20 (RSI 54.6, ATR 0.66)"
+    },
+    {
+      "time": 1795525200000,
+      "side": "SELL",
+      "price": 70.54521750120185,
+      "sizeSol": 34.42317436078252,
+      "reason": "trend flip (EMA20 < EMA50)",
+      "pnl": -94.70870318513971
+    },
+    {
+      "time": 1795734000000,
+      "side": "BUY",
+      "price": 71.05945990561503,
+      "sizeSol": 35.13028367712334,
+      "reason": "uptrend pullback to EMA20 (RSI 54.2, ATR 0.19)"
+    },
+    {
+      "time": 1795867200000,
+      "side": "SELL",
+      "price": 70.8172906077892,
+      "sizeSol": 35.13028367712334,
+      "reason": "trend flip (EMA20 < EMA50)",
+      "pnl": -10.995307638807844
+    },
+    {
+      "time": 1795996800000,
+      "side": "BUY",
+      "price": 71.39535171306073,
+      "sizeSol": 34.91771719087858,
+      "reason": "uptrend pullback to EMA20 (RSI 51.9, ATR 0.48)"
+    },
+    {
+      "time": 1796061600000,
+      "side": "SELL",
+      "price": 70.8762029484173,
+      "sizeSol": 34.91771719087858,
+      "reason": "trend flip (EMA20 < EMA50)",
+      "pnl": -20.602324953929383
+    }
+  ]
+}
