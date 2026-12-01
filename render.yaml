@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: oobe-agent
+    env: node
+    plan: free
+    buildCommand: pnpm install --frozen-lockfile && pnpm build
+    startCommand: node dist/cli.js run --port=$PORT
+    envVars:
+      - key: NODE_ENV
+        value: production
