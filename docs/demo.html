@@ -1,0 +1,16 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>OOBE Agent — Paper Trading Dashboard</title>
+<style>body{font-family:system-ui,sans-serif;max-width:900px;margin:24px auto;padding:0 16px;color:#111}h1{font-size:22px}.cards{display:flex;gap:12px;flex-wrap:wrap}.card{border:1px solid #ddd;border-radius:8px;padding:12px 16px;min-width:140px}.card b{font-size:20px;display:block}.muted{color:#666;font-size:13px}table{border-collapse:collapse;width:100%;font-size:13px}td,th{border-bottom:1px solid #eee;padding:6px;text-align:left}canvas{width:100%;height:180px;border:1px solid #ddd;border-radius:8px}</style></head><body>
+<h1>🤖 OOBE Agent — Autonomous Capital Agent (Paper Trading)</h1>
+<p class="muted">SOL/USDC · virtual NAV $10,000 · devnet read-only · no real funds · live since 2026-12-01T14:16:23.871Z</p>
+<div class="cards">
+<div class="card">NAV<b>$10000.00</b><span class="muted">0.00% total</span></div>
+<div class="card">SOL price<b>$72.99</b><span class="muted">CoinGecko</span></div>
+<div class="card">Trades<b>0</b><span class="muted">0W / 0L · 0% win</span></div>
+<div class="card">Max drawdown<b>0.00%</b><span class="muted">fees $0.00</span></div>
+</div>
+<h2>Equity curve</h2><canvas id="c" width="860" height="180"></canvas>
+<script>const pts=[10000,10000,10000,10000];const cv=document.getElementById('c');const x=cv.getContext('2d');const min=Math.min(...pts),max=Math.max(...pts);x.strokeStyle='#2563eb';x.lineWidth=2;x.beginPath();pts.forEach((v,i)=>{const px=10+i*(840/Math.max(pts.length-1,1));const py=170-((v-min)/((max-min)||1))*160;x[i?'lineTo':'moveTo'](px,py)});x.stroke();</script>
+<h2>Backtest (30d SOL hourly, honest numbers)</h2><p>Strategy -0.61% vs buy-and-hold -22.83% · 12 trades · win rate 33.3% · max DD 1.67% · final NAV $9938.79</p>
+<h2>Recent trades</h2><table><tr><th>#</th><th>Side</th><th>Price</th><th>Size</th><th>Notional</th><th>Realized PnL</th><th>Reason</th></tr><tr><td colspan="7">No trades yet.</td></tr></table>
+<p class="muted">Mandate: max 25% NAV/position · stop 4% · take-profit 8% · daily loss cap 3% · max 6 trades/day.</p>
+</body></html>
